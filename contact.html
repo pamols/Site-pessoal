@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Pamela Oliveira</title>
+    <link rel="stylesheet" href="index.css">
+    <style>
+        body {
+            color: white;
+            background-color: black;
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            padding: 40px 50px;
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            gap: 40px;
+            padding: 10px; /* Diminuí o padding vertical */
+            background-color: rgba(138, 43, 226, 0.1);
+            backdrop-filter: blur(6px);
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 20px;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: purple;
+        }
+
+        header h1 {
+            color: White;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        header h2 {
+            color: white;
+            font-weight: 400;
+            margin-bottom: 40px;
+        }
+
+        .contato-links {
+        display: flex;
+        justify-content: center;
+        gap: 70px; 
+        flex-wrap: wrap;
+        margin-top: 20px; 
+}
+
+        .contato-links a {
+            text-align: center;
+            color: white;
+            text-decoration: none;
+            transition: transform 0.3s ease;
+        }
+
+        .contato-links a:hover {
+            transform: translateY(-5px) scale(1.05);
+        }
+
+        .contato-links img {
+            width: 60px;
+            height: 60px;
+            margin-bottom: 8px;
+            transition: transform 0.3s ease;
+        }
+
+        .contato-links a:hover img {
+            transform: rotate(10deg) scale(1.1);
+        }
+
+        .contato-links p {
+            margin: 0;
+            font-size: 1rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <nav>
+            <ul>
+                <li><a href="index.html">Sobre mim</a></li>
+                <li><a href="project.html">Formação Acadêmica</a></li>
+                <li><a href="contact.html">Contato</a></li>
+            </ul>
+        </nav>
+
+        <header>
+            <h1>Contato:</h1>
+            <h2>Tel: (35) 99921-0193</h2>
+        </header>
+
+        <div class="contato-links">
+            <a href="https://www.instagram.com/pam_ols/" target="_blank" rel="noopener noreferrer">
+                <img src="./img/insta.svg" alt="Instagram">
+                <p>Instagram</p>
+            </a>
+
+            <a href="mailto:pamela.oliveira@sou.unifal-mg.edu.br" target="_blank" rel="noopener noreferrer">
+                <img src="./img/gmail.svg" alt="Gmail">
+                <p>Gmail</p>
+            </a>
+
+            <a href="https://wa.me/35999210193?text=Converse%20comigo%20pelo%20Whatsapp" target="_blank" rel="noopener noreferrer">
+                <img src="./img/whats.svg" alt="WhatsApp">
+                <p>WhatsApp</p>
+            </a>
+        </div>
+    </div>
+</body>
+</html>
